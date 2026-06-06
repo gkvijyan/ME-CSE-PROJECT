@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Research — Sushil</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container">
+      <a href="/" class="logo">Sushil</a>
+      <ul class="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/research.html" class="active">Research</a></li>
+        <li><a href="/reading-plan.html">Reading</a></li>
+        <li><a href="/publications.html">Publications</a></li>
+        <li><a href="/prototype/">Prototype</a></li>
+        <li><a href="/cv.html">CV</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+    <section class="section page-header">
+      <div class="container">
+        <h1>Research Focus</h1>
+        <p>AI/ML-Driven Threat Detection for Multi-Cloud Environments</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>Problem Statement</h2>
+        <p>Cloud environments generate massive volumes of telemetry (VPC flow logs, CloudTrail, K8s audit logs, runtime system calls). Traditional rule-based IDS miss zero-day attacks and produce high false-positive rates. <strong>This research explores adaptive ML models for real-time, multi-cloud threat detection that are adversarially robust, explainable, and production-ready.</strong></p>
+      </div>
+    </section>
+
+    <section class="section alt">
+      <div class="container">
+        <h2>Research Gaps Identified</h2>
+        <ol class="gap-list">
+          <li>Most IDS research uses <em>old datasets</em> (NSL-KDD, 1999). Modern cloud attack patterns (eBPF tampering, serverless injection, SBOM poisoning) are absent.</li>
+          <li>Existing ML-based solutions are evaluated on <em>single-cloud</em> setups &mdash; multi-cloud (AWS+Azure+GCP) correlation is underexplored.</li>
+          <li><em>Adversarial robustness</em> of cloud IDS models is rarely tested. Evasion attacks can trivially bypass current detectors.</li>
+          <li><em>Explainability</em> (XAI) is missing &mdash; security teams need to know <em>why</em> a threat was flagged, not just that it was.</li>
+          <li><em>Concept drift</em> in network traffic patterns over time degrades model accuracy. Online/adaptive learning for cloud IDS is under-studied.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>Sub-Topic Details</h2>
+
+        <div class="topic-deep">
+          <h3>1. AI/ML for Cloud Threat Detection <span class="tag active">Primary</span></h3>
+          <p><strong>Datasets:</strong> CICIDS2017, UNSW-NB15, CSE-CIC-IDS2018, custom AWS Flow Log data</p>
+          <p><strong>Models:</strong> Random Forest, XGBoost, LightGBM, 1D-CNN, LSTM, Transformers, TabNet</p>
+          <p><strong>Papers read:</strong> 10 / 30</p>
+          <p><strong>Prototype:</strong> Baseline RF classifier (in progress)</p>
+          <p><strong>Angle:</strong> Real-time multi-class classification with explainability + adversarial robustness</p>
+        </div>
+
+        <div class="topic-deep">
+          <h3>2. Zero Trust for Multi-Cloud <span class="tag">Secondary</span></h3>
+          <p><strong>Focus:</strong> NIST SP 800-207, IAM anomaly detection, cross-cloud policy enforcement (AWS Organizations, Azure Management Groups)</p>
+          <p><strong>Angle:</strong> ML-driven IAM behavioral analysis, privilege escalation detection</p>
+        </div>
+
+        <div class="topic-deep">
+          <h3>3. Cloud-Native Runtime Security <span class="tag">Exploratory</span></h3>
+          <p><strong>Focus:</strong> Kubernetes audit log anomaly detection, eBPF-based system call analysis (Falco, Tetragon, Tracee)</p>
+          <p><strong>Angle:</strong> ML on syscall sequences for container escape detection</p>
+        </div>
+
+        <div class="topic-deep">
+          <h3>4. Adversarial ML for Cybersecurity <span class="tag">PhD-level</span></h3>
+          <p><strong>Focus:</strong> Evasion attacks on IDS, backdoor poisoning, model stealing, robust training (adversarial training, certified defenses)</p>
+          <p><strong>Angle:</strong> Defending cloud-based ML models against adaptive adversaries</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt">
+      <div class="container">
+        <h2>Tools &amp; Skills Building</h2>
+        <div class="skills-grid">
+          <div><strong>Cloud:</strong> AWS (VPC, IAM, EC2, S3, CloudTrail, Lambda), Azure, GCP (in progress)</div>
+          <div><strong>Security:</strong> Prowler, ScoutSuite, Cloud Custodian, Falco, kube-bench</div>
+          <div><strong>ML:</strong> Python, scikit-learn, PyTorch, XGBoost, Optuna, MLflow</div>
+          <div><strong>Dev:</strong> Git, Docker, GitHub Actions, Jupyter, VS Code</div>
+          <div><strong>Writing:</strong> Overleaf (LaTeX), Zotero, draw.io</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 Sushil &middot; M.E. CSE &middot; PhD Aspirant &middot; Cloud Security Research</p>
+    </div>
+  </footer>
+</body>
+</html>
