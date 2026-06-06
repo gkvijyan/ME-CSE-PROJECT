@@ -2,7 +2,7 @@
 
 **AI/ML-Driven Threat Detection for Multi-Cloud Environments**
 
-[GitHub Pages Site](https://gkvijayan.github.io/ME-CSE-PROJECT)
+[GitHub Pages Site](https://gkvijyan.github.io/ME-CSE-PROJECT)
 
 ## About
 
@@ -32,4 +32,4 @@ M.E. CSE research on applying machine learning to cloud security threat detectio
 
 ## Contact
 
-GitHub: [@gkvijayan](https://github.com/gkvijayan)
+GitHub: [@gkvijyan](https://github.com/gkvijyan)
