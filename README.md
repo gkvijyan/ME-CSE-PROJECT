@@ -2,7 +2,7 @@
 
 **AI/ML-Driven Threat Detection for Multi-Cloud Environments**
 
-[GitHub Pages Site](https://sushil-enum.github.io/cloud-sec-research)
+[GitHub Pages Site](https://gkvijayan.github.io/cloud-sec-research)
 
 ## About
 
@@ -32,4 +32,4 @@ M.E. CSE research on applying machine learning to cloud security threat detectio
 
 ## Contact
 
-GitHub: [@sushil-enum](https://github.com/sushil-enum)
+GitHub: [@gkvijayan](https://github.com/gkvijayan)
