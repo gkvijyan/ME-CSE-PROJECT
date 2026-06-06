@@ -1,8 +1,8 @@
-# Cloud Security Research
+# ME.CSE PROJECT
 
 **AI/ML-Driven Threat Detection for Multi-Cloud Environments**
 
-[GitHub Pages Site](https://gkvijayan.github.io/cloud-sec-research)
+[GitHub Pages Site](https://gkvijayan.github.io/ME-CSE-PROJECT)
 
 ## About
 
